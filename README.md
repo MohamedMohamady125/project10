@@ -9,7 +9,8 @@
 **Institution:** Grand Canyon University, College of Engineering and Technology
 **Instructor:** Professor Citro
 **Project:** Project 10 — Advanced Shaders 2 (final project; continuation of Project 9)
-**Repository (BitBucket):** `https://bitbucket.org/<your-workspace>/cst-310-project10` *(replace with your private repository URL, and grant the instructor read access)*
+**Repository:** https://github.com/MohamedMohamady125/project10.git
+**Navigation video (Loom):** https://www.loom.com/share/1950a5352ded4ecb97e1994d16fef26a
 
 ---
 
@@ -365,8 +366,13 @@ Ctrl combinations do not reach the app, free them in
 | `screenshots/cube_parallax.png` | parallax-mapped cube close-up |
 | `screenshots/cylinder_bump.png` | bump-mapped cylinder close-up |
 
-The navigation video is `project10_tour.mp4` (upload it to YouTube/Vimeo/Loom as
-*unlisted/public* and paste the link into the digital-classroom submission).
+### Navigation video
+
+The fly-through across the checkerboard past the three mapped objects is on Loom:
+
+**▶ https://www.loom.com/share/1950a5352ded4ecb97e1994d16fef26a**
+
+The same recording is also committed as `project10_tour.mp4`.
 
 ---
 
