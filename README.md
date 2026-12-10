@@ -10,7 +10,7 @@
 **Instructor:** Professor Citro
 **Project:** Project 10 — Advanced Shaders 2 (final project; continuation of Project 9)
 **Repository:** https://github.com/MohamedMohamady125/project10.git
-**Navigation video (Loom):** https://www.loom.com/share/1950a5352ded4ecb97e1994d16fef26a
+**Navigation video (Loom):** https://www.loom.com/share/1cf7ba4eb21546eab7256402af0f011a
 
 ---
 
@@ -370,7 +370,7 @@ Ctrl combinations do not reach the app, free them in
 
 The fly-through across the checkerboard past the three mapped objects is on Loom:
 
-**▶ https://www.loom.com/share/1950a5352ded4ecb97e1994d16fef26a**
+**▶ https://www.loom.com/share/1cf7ba4eb21546eab7256402af0f011a**
 
 The same recording is also committed as `project10_tour.mp4`.
 
