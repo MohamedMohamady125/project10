@@ -328,7 +328,7 @@ static GLuint makeSkyboxVAO(){
 // --tour / --shot renderers so every path draws exactly the same scene.
 // ===========================================================================
 static Mesh gPlane, gSphere, gCube, gCyl;
-static GLuint gSkyVAO=0, gCubemap=0, gDiffuse=0, gHeight=0;
+static GLuint gSkyVAO=0, gCubemap=0, gDiffuse=0, gHeight=0, gChecker=0;
 static Shader *gSky=nullptr, *gEnv=nullptr, *gPar=nullptr, *gBump=nullptr, *gGround=nullptr;
 static int gWinW=1000, gWinH=700;
 
@@ -379,6 +379,8 @@ static void renderScene(){
     gGround->setMat4("model",identity().m);
     gGround->setVec3("lightPos",LIGHT.x,LIGHT.y,LIGHT.z);
     gGround->setVec3("viewPos",gCam.eye.x,gCam.eye.y,gCam.eye.z);
+    gGround->setFloat("uvRepeat",10.0f);     // 2x2 tile x10 -> 4-unit squares over the 80-unit plane
+    glActiveTexture(GL_TEXTURE0); glBindTexture(GL_TEXTURE_2D,gChecker); gGround->setInt("checkerMap",0);
     gPlane.draw();
 
     // --- Sphere: environment (cube) mapping --------------------------------
@@ -562,6 +564,7 @@ int main(int argc,char** argv){
     // Textures.
     gDiffuse=loadTexture2D("textures/diffuse.jpg");   // Bump-Picture.jpg (colour brick)
     gHeight =loadTexture2D("textures/height.jpg");    // Bump-Map.jpg     (grayscale relief)
+    gChecker=loadTexture2D("textures/checker.png");   // checkerboard ground texture
     gCubemap=loadCubemap({
         "textures/cubemap/posx.png","textures/cubemap/negx.png",
         "textures/cubemap/posy.png","textures/cubemap/negy.png",

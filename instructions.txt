@@ -16,7 +16,7 @@ shaders/skybox.*  ..... cube-map background
 shaders/envmap.*  ..... environment (cube) mapping  -> SPHERE
 shaders/parallax.* .... parallax occlusion mapping  -> CUBE
 shaders/bump.*    ..... bump mapping                -> CYLINDER
-shaders/ground.*  ..... procedural checkerboard
+shaders/ground.*  ..... image-textured checkerboard (textures/checker.png)
 textures/ ............. diffuse.jpg, height.jpg, and cubemap/ (six faces)
 Makefile .............. build rules (macOS + Linux)
 README.md ............. full documentation (cover page, math, references)

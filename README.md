@@ -45,7 +45,7 @@ ground under a cube-mapped sky:
 | **Sphere** | Environment Mapping (Cube Mapping) | `shaders/envmap.vs` / `.frag` | six sky cube-map faces |
 | **Cube** | Parallax (Occlusion) Mapping | `shaders/parallax.vs` / `.frag` | `Bump-Map.jpg`, `Bump-Picture.jpg` |
 | **Cylinder** | Bump Mapping | `shaders/bump.vs` / `.frag` | `Bump-Map.jpg`, `Bump-Picture.jpg` |
-| Ground | Procedural checkerboard | `shaders/ground.vs` / `.frag` | — |
+| Ground | Image-textured checkerboard | `shaders/ground.vs` / `.frag` | `textures/checker.png` |
 | Sky | Cube-map background | `shaders/skybox.vs` / `.frag` | six sky cube-map faces |
 
 The program is written in modern (core-profile) OpenGL 3.3, using the same
@@ -388,7 +388,8 @@ shaders/skybox.*  ..... cube-map background
 shaders/envmap.*  ..... environment (cube) mapping — sphere
 shaders/parallax.* .... parallax occlusion mapping — cube
 shaders/bump.*    ..... bump mapping — cylinder
-shaders/ground.*  ..... procedural checkerboard
+shaders/ground.*  ..... image-textured checkerboard (samples textures/checker.png)
+textures/checker.png .. black/white checkerboard ground texture
 textures/diffuse.jpg .. colour brick (copy of Bump-Picture.jpg)
 textures/height.jpg ... grayscale relief (copy of Bump-Map.jpg)
 textures/cubemap/ ..... posx/negx/posy/negy/posz/negz.png (the six sliced faces)
